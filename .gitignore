@@ -1,0 +1,17 @@
+/*
+!/.gitignore
+!/README.md
+!/SalesVision/
+!/database/
+/database/*
+!/database/schema.sql
+.env
+.env.*
+*.log
+*.zip
+*.csv
+*.xlsx
+/SalesVision/**/*.sql
+/SalesVision/assets/images/products/*
+!/SalesVision/assets/images/products/sv_*.svg
+!/SalesVision/assets/images/products/mouse_001*.png

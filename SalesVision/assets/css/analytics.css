@@ -1,0 +1,21 @@
+.report-links,.plot-options,.report-controls #custom-dates:not([hidden]){display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.report-controls{align-items:flex-end;gap:12px;padding:16px}
+.report-controls label{font-size:13px;font-weight:650;display:grid;gap:7px}
+.report-controls .btn,.report-controls select,.report-controls input{height:42px}
+.report-controls .btn{font-size:14px;padding-inline:18px}
+.dates{margin:18px 0 14px;font-size:13px}.dates span{margin:0 6px}.dates b{color:#d2dfef;font-weight:500}
+.stats{margin-bottom:20px}.stats .panel{padding:21px 22px}.stats h2{margin:13px 0 15px;font-size:25px;line-height:1.2}
+.stats small{display:inline-block;color:#a6b8cf;font-size:12px}
+.up,.down,.same{display:inline-block;margin-right:10px;font-weight:650}.up{color:#49d7a1}.down{color:#ff7886}.same{color:#afbed3}
+.return-panels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.return-panels .panel{margin:0}.return-panels .scroll-table{max-height:490px}
+.return-panels td,.return-panels th{padding:12px 7px;white-space:nowrap;font-size:12px}
+.return-panels i{display:inline-block;width:16px;height:9px;border-radius:2px;margin-right:8px}
+.donut{width:min(65%,235px);aspect-ratio:1;margin:24px auto;border-radius:50%;display:grid;place-items:center}
+.donut strong{background:#131922;border-radius:50%;width:53%;aspect-ratio:1;display:grid;place-content:center;text-align:center;font-size:24px}.donut small{font-weight:400;font-size:13px}
+.rate{display:block;min-width:100px;padding:4px 8px;background:linear-gradient(to right,#af44575e var(--pct),#222d3e var(--pct));border-radius:5px}
+.trend h2{margin:0}.plot-options{font-size:13px;color:#bfd0e6}.plot-options input{accent-color:#98a8c1}.plot-options select{color:#f3f6fb}
+.plot-box{position:relative}.plot-box svg{display:block;width:100%;height:330px;touch-action:pan-y}.plot-box output{position:absolute;background:#080e18f5;color:#e3efff;border:1px solid #455b79;border-radius:10px;box-shadow:0 6px 25px #0005;padding:12px;max-width:95%;font-size:13px;pointer-events:none;white-space:pre-line}
+.trend summary{border-top:1px solid #304055;padding-top:14px;margin-top:12px;font-size:13px;color:#77b7ff;cursor:pointer}
+@media(max-width:910px){.return-panels{grid-template-columns:1fr}.stats h2{font-size:21px}.plot-options{gap:7px}}
+@media(max-width:600px){.trend{padding:10px}.plot-box svg{height:265px}.dates b{display:block}.dates span{display:none}.report-controls .btn{padding-inline:10px}}

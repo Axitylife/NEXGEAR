@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 520" width="600" height="520" color="#a26bff">
+ <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0e1626"/><stop offset="1" stop-color="#1b2940"/></linearGradient><radialGradient id="glow" cx="43%" cy="55%"><stop stop-color="#a26bff" stop-opacity=".32"/><stop offset="1" stop-color="#a26bff" stop-opacity="0"/></radialGradient><linearGradient id="obj" x2="1" y2="1"><stop stop-color="#415069"/><stop offset=".5" stop-color="#1b283e"/><stop offset="1" stop-color="#0b1425"/></linearGradient></defs>
+ <rect width="600" height="520" fill="url(#bg)"/><rect width="600" height="520" fill="url(#glow)"/>
+ <g transform=" rotate(0 300 260)" fill="url(#obj)" stroke="currentColor" stroke-width="5"><rect x="233" y="91" width="134" height="241" rx="67"/><path d="M192 216v25a108 108 0 0 0 216 0v-25M300 350v69M219 419h162M234 184h132M234 211h132M234 238h132" fill="none" stroke-width="9"/></g>
+ <path d="M38 459h520" stroke="#35435a" stroke-width="2"/><text x="38" y="478" font-family="Segoe UI, sans-serif" font-size="13" letter-spacing="2" font-weight="700" fill="#87badf">NEXGEAR / GAMING GEAR</text></svg>
